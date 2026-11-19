@@ -1,0 +1,20 @@
+{
+  "chamfer_mm": 1.7596777954610636,
+  "accuracy_mean_mm": 1.8867905733230674,
+  "accuracy_median_mm": 1.0947710455478115,
+  "completeness_mean_mm": 1.6325650175990596,
+  "completeness_median_mm": 1.151529773767332,
+  "reference_diagonal_mm": 164.72552303829664,
+  "chamfer_pct_of_diagonal": 1.0682484189483863,
+  "fscore_1mm": 0.45055674676524954,
+  "fscore_2mm": 0.7153369595601938,
+  "fscore_5mm": 0.9423152329004483,
+  "icp_trimmed_rms_mm": 1.5910172146650228,
+  "fitted_scale": 110.1970162310505,
+  "reference_parts": null,
+  "reference_extents_mm": [
+    97.55,
+    93.34,
+    94.37
+  ]
+}
