@@ -73,7 +73,7 @@ Fotos (5–30) → Kameraposen schätzen (COLMAP, oder vorgegebene Posen)
   jedem Neustart/Timeout der Laufzeitumgebung geht *alles* verloren: venv, Datensatz,
   Masken, Trainingsergebnisse. Das ist über mehrere Tage hinweg **sehr häufig** passiert
   (nicht nur beim expliziten Neustart, auch scheinbar "von selbst" zwischen zwei
-  Nachrichten im Chat, vermutlich durch Colab-Idle-Timeouts). Ein Neuaufbau von venv +
+  Zellen, vermutlich durch Colab-Idle-Timeouts). Ein Neuaufbau von venv +
   Datensatz + Masken dauert **ca. 20–25 Minuten**.
 - **Wichtigste Lehre daraus (siehe auch Abschnitt 6):** *Nicht* versuchen, das große venv
   (ca. 3,8 GB) als ein einziges Archiv auf Google Drive zu sichern — das ist mehrfach
@@ -172,7 +172,7 @@ vorgibt — SAM2 ist die aktuell verwendete, produktive Version:
   muss `<stem>.png` heißen, unabhängig von der Dateiendung des Originalbildes.
 
 **Vollständiger Code** (Modelle laden + Masken erzeugen) liegt in `pipeline_clean.ipynb`,
-Teil 4, und ist außerdem als Ad-hoc-Zellen mehrfach im Chat-Verlauf dokumentiert.
+Teil 4.
 
 ### Teil 3 — Training mit Masken + Mesh nur vom Objekt
 
@@ -493,7 +493,7 @@ nichts davon öffnen.
    zurück (Abschnitt 2). Vor jeder längeren Arbeitssitzung zuerst prüfen, ob venv/Datensatz/
    Masken noch da sind, und im Zweifel zuerst den Cache aus `nerf_cache/` wiederherstellen
    (Masken/Ergebnisse in Sekunden statt in Minuten), statt sofort alles neu zu bauen.
-6. **`pipeline_clean.ipynb` mit dem tatsächlichen Chat-Verlauf synchronisieren.** Die
+6. **`pipeline_clean.ipynb` mit den tatsächlich ausgeführten Zellen synchronisieren.** Die
    Notebook-Datei enthält nicht alle zuletzt verwendeten Codezellen (z. B. den
    Sparse-View-COLMAP-Test aus Abschnitt 4b und das Evaluierungsskript aus Abschnitt 5
    fehlen dort noch) — bei Gelegenheit als eigene Notebook-Abschnitte nachtragen, damit

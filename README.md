@@ -41,11 +41,10 @@ Version [`truck_object_30k_watertight.stl`](results/truck/truck_object_30k_water
 
 > **Fehlt noch:** ein Vorher/Nachher-Vergleich mit 1–2 Original-Fotos aus dem
 > `truck`-Datensatz und der zugehörigen SAM2-Segmentierungsmaske. Diese liegen nur auf
-> Colab/Google Drive (`/content/tandt/truck/images`, `/content/tandt/truck/masks`) — hier
-> lokal nicht vorhanden. Zum Ergänzen: aus Colab je ein Originalbild und die passende
-> `masks/<gleicher-name>.png`-Datei herunterladen und unter `docs/images/` ablegen
-> (z. B. `photo_original.jpg`, `photo_mask.png`), dann sage Bescheid — ich baue sie ins
-> README ein.
+> Colab/Google Drive (`/content/tandt/truck/images`, `/content/tandt/truck/masks`), nicht
+> im Repository. Zum Ergänzen je ein Originalbild und die passende
+> `masks/<gleicher-name>.png`-Datei unter `docs/images/` ablegen
+> (z. B. `photo_original.jpg`, `photo_mask.png`) und hier einbinden.
 
 ## Evaluierung
 
